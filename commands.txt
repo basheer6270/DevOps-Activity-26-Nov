@@ -1,0 +1,13 @@
+http
+https
+git repo
+ps directive
+sh recording
+start to get
+ps in order to allow
+python to start an http
+curl request against our
+bash script that populates
+start up the web server just
+bash script and so that is what
+sh the page we'll be able to see

@@ -1,0 +1,3 @@
+RDS_INSTANCE=db-feasible-kitten
+ENGINE=postgres
+SIZE=small

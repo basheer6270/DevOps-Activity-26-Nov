@@ -1,0 +1,2 @@
+S3_BUCKET=webapp-data-feasible-kitten
+ENCRYPTION=on

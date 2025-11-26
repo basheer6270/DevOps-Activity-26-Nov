@@ -1,0 +1,4 @@
+PROJECT=terraform-demo
+APP=feasible-kitten
+REGION=local-region-1
+INSTANCES=web-feasible-kitten-1,web-feasible-kitten-2,web-feasible-kitten-3

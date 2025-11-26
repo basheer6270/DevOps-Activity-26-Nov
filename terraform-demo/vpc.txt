@@ -1,0 +1,2 @@
+VPC_NAME=feasible-kitten
+REGION=local-region-1

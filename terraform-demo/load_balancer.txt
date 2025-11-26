@@ -1,0 +1,3 @@
+LOAD_BALANCER=lb-feasible-kitten
+TARGETS=web-feasible-kitten-1,web-feasible-kitten-2,web-feasible-kitten-3
+PORT=80
